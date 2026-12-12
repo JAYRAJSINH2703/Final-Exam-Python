@@ -6,6 +6,11 @@
 
 A simple and interactive **Inventory List Analyzer** built using Python. This project allows users to enter inventory items, manage their quantities, and generate a summary containing useful stock statistics.
 
+
+## Explanation Video 🎥:
+
+https://drive.google.com/file/d/1feYz6q5zdiMk6LviVaBrRbhN1AH277ZZ/view?usp=sharing
+
 ## Screen Shot 📸:
 
 <img width="660" height="683" alt="Screenshot 2026-12-11 at 11 48 37 PM" src="https://github.com/user-attachments/assets/a35be22e-1099-4078-8f3e-efbdfda56f9d" />
